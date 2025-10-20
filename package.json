@@ -1,0 +1,12 @@
+{
+  "name": "req2arch",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node r2a.js"
+  },
+  "dependencies": {
+    "@xenova/transformers": "^2.17.2",
+    "ml-kmeans": "^6.0.0"
+  }
+}

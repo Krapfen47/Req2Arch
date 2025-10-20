@@ -1,0 +1,109 @@
+We guarantee breakfast delivery in less than 25 minutes to all parts of the city.
+
+We offer prepackaged breakfasts such as the mini-breakfast, which includes one croissant and one coffee.
+
+We offer the luxury breakfast, which includes one croissant, one glass of orange juice, two kinds of jam, ham, eggs, and one cup of coffee.
+
+Customers can assemble an individual breakfast by choosing from a list of simple products (croissant, orange juice, butter, etc.).
+
+A prepackaged product may contain simple products or other prepackaged products.
+
+A typical order consists of various amounts of simple and prepackaged products.
+
+Each product has a unit (e.g., 100 grams) and a price per unit in Euros.
+
+Currently, customers can place orders only over the phone.
+
+Customers call our company number and provide their customer number.
+
+Each customer has a unique customer number.
+
+There are no collective orders of multiple customers.
+
+After authentication, customers name one or more products to add to the shopping cart.
+
+Customers unsure about certain products can specify characteristics (e.g., less than 300 calories, less than €4) to get a list of suitable products.
+
+Customers can place a follow-up order by using a previous order as a blueprint.
+
+Orders can be assembled using three methods: direct naming of products, choosing from a list provided by the phone clerk, or using a blueprint order.
+
+Only one blueprint order can be used per order.
+
+An order can serve as a blueprint for multiple future orders.
+
+Each customer has a single predefined delivery address.
+
+The process ends with the phone clerk providing the customer with a unique order number.
+
+The packing clerk assembles the ordered products and places them into a paper bag.
+
+The packing clerk prints a label with their name, the customer’s full name, address, order number, and assigned delivery clerk.
+
+The label is attached to the paper bag.
+
+The packing clerk prints two copies of the invoice.
+
+The invoice shows the same information as the label, plus the ordered products, their amounts, prices, and the total sum.
+
+Each invoice copy receives a separate number if printed multiple times.
+
+The delivery clerk calculates the optimal itinerary, often using a spreadsheet.
+
+Many orders may be fulfilled within a single delivery itinerary.
+
+The delivery clerk prints the optimal itinerary, collects the corresponding bags and invoices, and delivers them to customers.
+
+Customers confirm delivery by signing one copy of the invoice.
+
+Customers keep the second copy of the invoice.
+
+Customers can inquire about the status of their order by providing the order number to the phone clerk.
+
+The phone clerk informs the customer whether the delivery clerk is already on the way.
+
+Customers can cancel orders by calling the phone clerk and providing the order number.
+
+Once the order has been assembled, cancelation is not possible.
+
+A cancelation cannot be undone.
+
+Orders cannot be updated. Customers must cancel and place a new order to make changes.
+
+The process will be automated by a web-based application, without changing the current workflow.
+
+The application replaces phone ordering, labeling via text processing, and itinerary calculation tools.
+
+The application supports the following browsers: Chrome 120+, Firefox 120+, Edge 120+, and Opera 110+.
+
+User groups include customers, packing clerks, delivery clerks, and managers.
+
+There will be no phone clerks in the future.
+
+Delivery confirmation will be browser-based: the delivery clerk presents a smartphone, and the customer enters their password to confirm.
+
+The application provides a browser-based product search that requires no authentication.
+
+Product search replaces the need for the phone clerk to list suitable products.
+
+Customers can also order via SMS by sending a defined string to our company number.
+
+SMS order example: C 2339110045 W mypswd P EGG 1 P TOAST 2 P OJUICE 1.
+
+Each product has a unique product code.
+
+SMS orders can contain multiple products but are limited by message length.
+
+The system responds to SMS orders with a message specifying the assigned order number.
+
+Customers can cancel orders via SMS by sending a message like O 261273842.
+
+The payment system receives interface records for expected payments.
+
+Interface records include the customer number, order number, amount in Euros, and expected payment date.
+
+After the packing clerk finishes an order, an expected payment record is sent to the payment system.
+
+The system automatically prints a nightly business report for managers.
+
+The report lists all orders of the day, including product details, amounts, packing clerk, delivery clerk, customer, customer address, and order number.
